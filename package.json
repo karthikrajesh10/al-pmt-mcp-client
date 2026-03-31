@@ -1,0 +1,25 @@
+{
+  "name": "al-pmt-mcp-client",
+  "version": "1.0.0",
+  "description": "Pluggable MCP Client for AL PMT — supports MockLLM, Ollama, and future providers",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node --esm src/index.ts",
+    "start:mock": "LLM_PROVIDER=mock node dist/index.js",
+    "start:ollama": "LLM_PROVIDER=ollama node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "dotenv": "^16.0.0"
+  },
+  "optionalDependencies": {
+    "ollama": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
